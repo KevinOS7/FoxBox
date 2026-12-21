@@ -1,0 +1,7 @@
+{
+  "schema": 2,
+  "revision": 1,
+  "startTimeoutMs": 12500,
+  "retryDelayMs": 1800,
+  "updates": []
+}
